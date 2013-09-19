@@ -3,8 +3,8 @@ Contributors: dfactory
 Donate link: http://www.dfactory.eu/
 Tags: cookie, cookies, notice, notification, notify, cookie, cookie compliance, cookie law, eu cookie, privacy, privacy directive, consent, Bootstrap
 Requires at least: 3.3
-Tested up to: 3.5.2
-Stable tag: 1.0.0
+Tested up to: 3.6.1
+Stable tag: 1.0.1
 License: MIT License
 License URI: http://opensource.org/licenses/MIT
 
@@ -30,9 +30,9 @@ For more information, check out plugin page at [dFactory](http://www.dfactory.eu
 
 == Installation ==
 
-1. Install Cookie Notice either via the WordPress.org plugin directory, or by uploading the files to your server</li>
-1. Activate the plugin through the 'Plugins' menu in WordPress</li>
-1. Go to the Cookie Notice settings and set your options.</li>
+1. Install Cookie Notice either via the WordPress.org plugin directory, or by uploading the files to your server
+2. Activate the plugin through the 'Plugins' menu in WordPress
+3. Go to the Cookie Notice settings and set your options.
 
 == Frequently Asked Questions ==
 
@@ -44,9 +44,13 @@ No questions yet.
 
 == Changelog ==
 
-= 1.0 =
+= 1.0.1 =
+* Tweak: Changed setting cookie mode from AJAX to JS driven
+
+= 1.0.0 =
 Initial release
 
 == Upgrade Notice ==
 
-Initial release of Cookie Notice
+= 1.0.1 =
+* Tweak: Changed setting cookie from AJAX to JS driven
